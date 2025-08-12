@@ -4,9 +4,8 @@ const nextConfig: NextConfig = {
   images: {
     remotePatterns: [
       {
-        protocol: 'https',
-        hostname: 'd4lgxe9bm8juw.cloudfront.net',
-        pathname: '**',
+        protocol: "https",
+        hostname: "d4lgxe9bm8juw.cloudfront.net",
       },
     ],
   },
